@@ -19,7 +19,11 @@
 
 # WILDMOD v0.1.2 TEST
 
-**Windows 시험판 · 공개 준비 중**　|　[English](#english)
+**[Windows 시험판 다운로드 · v0.1.2](https://github.com/diesiraeq-lab/WILDMOD/releases/tag/v0.1.2)**　|　[English](#english)
+
+[![WILDMOD v0.1.2 TEST · 사막에서 촬영하는 사진가와 E-M1X 변환 화면](wildmod.png)](https://github.com/diesiraeq-lab/WILDMOD/releases/tag/v0.1.2)
+
+릴리스의 **Assets**에서 `WILDMOD-v0.1.2-TEST.exe`를 선택하세요. 개인 검토용으로 만든 시험판이며, 포함된 E-M1X 변경 데이터의 재배포 권한은 확인되지 않았습니다.
 
 새가 나뭇가지에서 날아오르는 순간, 추적 표시가 새를 따라가지 않고 가지에 남는다면 어디서부터 바꿔야 할까요?
 
@@ -59,6 +63,8 @@ Windows용 WILDMOD는 사용자가 직접 선택한 순정 BIN을 PC에서 확�
 - **Integrate AI subject detection** so C-AF+TR can use the detected position to follow the same subject.
 
 ### WILDMOD v0.1.2 TEST · Windows preview
+
+**[Download the Windows pre-release](https://github.com/diesiraeq-lab/WILDMOD/releases/tag/v0.1.2)** · Select `WILDMOD-v0.1.2-TEST.exe` under **Assets**. This build was prepared for private evaluation. Redistribution rights for the embedded E-M1X modification data have not been confirmed.
 
 When a bird takes off, the tracking marker can stay on the branch. WILDMOD is an independent firmware project for Olympus and OM SYSTEM cameras. Its first goal is to follow a selected subject as soon as it moves and keep tracking it against a busy background.
 
