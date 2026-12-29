@@ -73,3 +73,15 @@ The browser tool in development checks a user-supplied firmware file against the
 **This repository currently contains documentation only.** No application or manufacturer firmware is available for download.
 
 [Related research · E-M1X stock AF simulation results](https://github.com/diesiraeq-lab/em1x-af-simulator#english)
+
+---
+
+## WILDMOD 후원 · Support WILDMOD
+
+WILDMOD 개발을 응원하고 싶으시다면 아래 주소를 누르거나 QR 코드를 스캔해 주세요.
+
+To support WILDMOD development, follow the link or scan the QR code below.
+
+**[https://buymeacoffee.com/builtforwild](https://buymeacoffee.com/builtforwild)**
+
+[![WILDMOD 후원 QR · Buy Me a Coffee](support.svg)](https://buymeacoffee.com/builtforwild)
