@@ -78,9 +78,9 @@ The browser tool in development checks a user-supplied firmware file against the
 
 ## SPECIAL THANKS
 
-Olympus와 OM SYSTEM 카메라를 연구하는 분들을 위해 도구를 만들고 공유해 주신 두 분께 감사드립니다.
+Olympus와 OM SYSTEM 카메라를 연구하는 분들을 위해 도구와 아이디어를 공유해 주신 두 분께 감사드립니다.
 
-Thank you both for building and sharing tools that help others explore Olympus and OM SYSTEM cameras.
+Thank you both for sharing tools and ideas that help others explore Olympus and OM SYSTEM cameras.
 
 - **[flatpanda](https://github.com/flatpanda)** — [OM-EMU](https://github.com/flatpanda/om-emu) 제작자 · Creator of OM-EMU
 - **[azqeurio](https://github.com/azqeurio)** — [DB FIRMWARE](https://github.com/azqeurio/om-c-firmware) 제작자 · Creator of DB FIRMWARE
