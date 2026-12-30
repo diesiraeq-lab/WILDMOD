@@ -50,8 +50,6 @@ WILDMOD는 Olympus와 OM SYSTEM 카메라의 연속 자동초점과 피사체 �
 | OM-5 | 1.2 |
 | OM-5 Mark II | 1.1 |
 
-Windows용 WILDMOD는 사용자가 직접 선택한 순정 BIN을 PC에서 확인하고 **AF48.03 NOLOG**를 적용한 시험용 파일을 별도로 저장합니다. 원본은 그대로 유지됩니다. PC 시험에서 6개 기종 모두 변환 결과가 각 기종의 기준 파일과 바이트 단위로 일치했습니다.
-
 - 대상 환경은 Windows 10·11과 .NET Framework 4.8입니다.
 - 실행 파일은 전자서명이 없으며 제조사의 공식 제품이 아닙니다.
 - 순정 펌웨어와 변환 완료 BIN은 배포하지 않습니다.
@@ -103,8 +101,6 @@ When a bird takes off, the tracking marker can stay on the branch. WILDMOD is an
 | E-M5 Mark III | 1.7 |
 | OM-5 | 1.2 |
 | OM-5 Mark II | 1.1 |
-
-WILDMOD checks a user-supplied stock BIN locally and saves a separate test file with **AF48.03 NOLOG** applied. The original stays unchanged. All six outputs matched their respective reference files byte for byte in PC tests.
 
 - Target environment — Windows 10 or 11 with .NET Framework 4.8.
 - This is an unsigned, unofficial build.
