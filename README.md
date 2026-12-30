@@ -3,7 +3,7 @@
 > [!WARNING]
 > **개발자가 보유한 카메라는 E-M1X 한 대뿐입니다.** 실제 촬영 테스트와 성능 검증은 대부분 E-M1X로 진행하며, 앞으로도 이 기종을 기준으로 개발합니다.
 >
-> **PC 파일 시험 전용입니다. 변환한 파일을 카메라에 장입하지 마세요.** v0.2.1 TEST는 6개 기종의 파일 변환과 기준본 대조를 지원합니다. 이 버전으로 실제 카메라의 기동과 촬영을 검증하지 않았습니다.
+> **실제 카메라에서 검토 전 입니다** v0.2.1 TEST는 6개 기종의 파일 변환과 기준본 대조를 지원합니다. 이 버전으로 실제 카메라의 기동과 촬영을 검증하지 않았습니다.
 >
 > 이 프로젝트의 산출물을 사용하는 데 따른 모든 책임은 사용자 본인에게 있습니다. 제작자는 펌웨어 장입 또는 사용 중 발생하는 오작동, 기기 손상, 데이터 손실에 대해 책임을 지지 않습니다.
 
@@ -67,7 +67,7 @@ Windows용 WILDMOD는 사용자가 직접 선택한 순정 BIN을 PC에서 확�
 > [!WARNING]
 > **The E-M1X is the only camera I own.** I use it for most field tests and performance evaluations. It will remain the reference camera for future development.
 >
-> **PC file testing only. Do not install converted files on a camera.** This build has not been tested for startup or shooting on any physical camera.
+> **PC file testing only.** This build has not been tested for startup or shooting on any physical camera.
 >
 > You assume full responsibility for using any files or tools from this project. The developer accepts no liability for malfunctions, equipment damage, or data loss during firmware installation or use.
 
