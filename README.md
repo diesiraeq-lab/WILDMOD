@@ -30,7 +30,7 @@
 
 WILDMOD는 Olympus와 OM SYSTEM 카메라의 연속 자동초점과 피사체 추적(C-AF+TR)을 개선하기 위한 독립 펌웨어 프로젝트입니다. 첫 번째 개발 목표는 촬영자가 지정한 피사체가 움직이기 시작할 때 추적이 바로 시작되고, 배경이 복잡해져도 같은 대상을 유지하는 것입니다.
 
-### v0.2.1 변경 사항 · AF48.03 NOLOG
+### v0.2.1 변경 사항 
 
 - 트래커 UI를 안정화하고 **기계식 셔터 Low 연사**에 트래커를 연동했습니다. 전자식 Low 연사는 검토 중입니다.
 - 첫 반셔터에서 유효한 순정 등록 위치를 우선합니다. 등록 정보가 불충분하면 사용자가 지정한 측거점을 사용합니다. 반셔터를 유지하는 동안 새 후보가 나타나도 시작점을 다시 선택하지 않습니다.
@@ -84,7 +84,7 @@ Windows용 WILDMOD는 사용자가 직접 선택한 순정 BIN을 PC에서 확�
 
 When a bird takes off, the tracking marker can stay on the branch. WILDMOD is an independent firmware project for Olympus and OM SYSTEM cameras. Its first goal is to follow a selected subject as soon as it moves and keep tracking it against a busy background.
 
-#### Changes in v0.2.1 · AF48.03 NOLOG
+#### Changes in v0.2.1 
 
 - Stabilized the tracker UI and integrated tracking with **mechanical shutter Low bursts**. Electronic Low remains under review.
 - At the first half-press, the tracker prefers a valid position registered by the camera and falls back to the selected AF point. Later candidates do not replace the starting point during the same press.
