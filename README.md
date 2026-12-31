@@ -1,13 +1,33 @@
 ## 개발자 한계와 사용자 책임
 
 > [!WARNING]
-> **개발자가 보유한 카메라는 E-M1X 한 대뿐입니다.** 실제 촬영 테스트와 성능 검증은 대부분 E-M1X로 진행하며, 앞으로도 이 기종을 기준으로 개발합니다.
+> **개발자는 E-M1X와 OM-1 Mark II를 보유하고 있습니다.** 실기 테스트는 두 기종을 중심으로 진행합니다. 다른 기종은 실제 카메라에서 정상 작동하는지 확인하지 못했습니다.
 >
-> **실제 카메라에서 검토 전 입니다** v0.2.1 TEST는 6개 기종의 파일 변환과 기준본 대조를 지원합니다. 이 버전으로 실제 카메라의 기동과 촬영을 검증하지 않았습니다.
+> v0.3.1은 기존 6종의 파일 변환을 지원하는 시험판입니다. OM-1 Mark II는 최적화 중이며 이번 배포본에는 포함되지 않습니다.
 >
 > 이 프로젝트의 산출물을 사용하는 데 따른 모든 책임은 사용자 본인에게 있습니다. 제작자는 펌웨어 장입 또는 사용 중 발생하는 오작동, 기기 손상, 데이터 손실에 대해 책임을 지지 않습니다.
 
+## 프로젝트 성과
+
+### 당신의 카메라가 이렇게 바뀝니다
+
+**C-AF+TR 기능 개선** · 두 카메라의 실기 영상에서 녹색 추적 박스와 위상차 AF(PDAF) 측거점이 어떻게 표시되는지 살펴보세요.
+
+#### OM-1 Mark II
+
+최적화 작업 중인 개발 버전입니다. v0.3.1에서는 지원하지 않습니다.
+
+https://github.com/user-attachments/assets/8d92cf4c-f385-4701-9058-929beb8698db
+
+#### E-M1X
+
+개선된 C-AF+TR의 실제 동작을 아래 영상에서 확인하세요.
+
+https://github.com/user-attachments/assets/9597a4ed-ff7e-4d4b-8715-cbe1819f30b0
+
 ## 향후 개발 계획
+
+- **지원 기종 확대** — OM-1 Mark II, OM-1, OM-3에 개선된 AF 추적 기능을 추가할 예정입니다.
 
 - **C-AF+TR 성능 개선** — 피사체가 갑자기 방향을 바꾸거나 잠시 가려져도 같은 대상을 계속 추적하도록 개선합니다.
 - **전자식 셔터 Low 연사** — 트래커 연동을 검토하고 연사 중 추적이 유지되는지 확인해야 합니다.
@@ -16,30 +36,38 @@
 
 ---
 
-# WILDMOD v0.2.1 TEST
+# WILDMOD v0.3.1
 
-**[Windows 시험판 다운로드 · v0.2.1](https://github.com/diesiraeq-lab/WILDMOD/releases/tag/v0.2.1)**　|　[English](#english)
+**[Windows 시험판 다운로드 · v0.3.1](https://github.com/diesiraeq-lab/WILDMOD/releases/tag/v0.3.1)**　|　[English](#english)
 
-[![WILDMOD v0.1.4 화면 예시 · 사막에서 촬영하는 사진가와 E-M1X 변환 화면](wildmod.png)](https://github.com/diesiraeq-lab/WILDMOD/releases/tag/v0.2.1)
+[![WILDMOD v0.1.4 화면 예시 · 사막에서 촬영하는 사진가와 E-M1X 변환 화면](wildmod.png)](https://github.com/diesiraeq-lab/WILDMOD/releases/tag/v0.3.1)
 
 *위 이미지는 이전 v0.1.4 화면입니다. / Screenshot from v0.1.4.*
 
-릴리스의 **Assets**에서 `WILDMOD-v0.2.1-AF48.03-NOLOG-TEST.exe`를 선택하세요. 개인 검토용으로 만든 시험판이며, 포함된 변경 데이터의 재배포 권한은 확인되지 않았습니다.
+릴리스의 **Assets**에서 `WILDMOD-v0.3.1.exe`를 선택하세요. 개인 검토용으로 만든 시험판이며, 포함된 변경 데이터의 재배포 권한은 확인되지 않았습니다.
 
 새가 나뭇가지에서 날아오르는 순간, 추적 표시가 새를 따라가지 않고 가지에 남는다면 어디서부터 바꿔야 할까요?
 
 WILDMOD는 Olympus와 OM SYSTEM 카메라의 연속 자동초점과 피사체 추적(C-AF+TR)을 개선하기 위한 독립 펌웨어 프로젝트입니다. 첫 번째 개발 목표는 촬영자가 지정한 피사체가 움직이기 시작할 때 추적이 바로 시작되고, 배경이 복잡해져도 같은 대상을 유지하는 것입니다.
 
-### v0.2.1 변경 사항 
+### v0.3.1 변경 사항
 
-- 트래커 UI를 안정화하고 **기계식 셔터 Low 연사**에 트래커를 연동했습니다. 전자식 Low 연사는 검토 중입니다.
-- 첫 반셔터에서 유효한 순정 등록 위치를 우선합니다. 등록 정보가 불충분하면 사용자가 지정한 측거점을 사용합니다. 반셔터를 유지하는 동안 새 후보가 나타나도 시작점을 다시 선택하지 않습니다.
-- 반셔터 해제를 감지하면 임시 좌표를 지웁니다. 아주 짧은 해제는 놓칠 수 있습니다.
-- 별도 E-M1X 기록용 빌드에서 관찰된 기동 직후 첫 표시 지연이 이 버전에서 해소됐는지는 확인되지 않았습니다.
+E-M1X는 계속 지원합니다. 다음 두 개선 사항은 **E-M1X를 제외한 기존 5종**에 적용됩니다.
+
+1. 전자식 셔터 사용 시 AF 추적 성능을 개선했습니다.
+2. 카메라 동작 안정성을 개선했습니다.
+
+**C-AF+TR 작동 순서**  
+순정 C-AF → C-AF+TR(녹색 추적 박스) → 추가 알고리즘 작동(PDAF 측거점 표시)
+
+> [!WARNING]
+> **전원 켜기 직후** 초점을 잡으면 문제가 발생할 수 있습니다. 내부 프로세서가 부팅될 때까지 기다려 주세요.
+>
+> **AEL/AFL 버튼**과 현재 C-AF+TR 사이에 호환성 문제가 있습니다. 추후 수정할 예정입니다.
 
 ### PC 파일 변환 지원 기종
 
-**E-M1 Mark II 3.7**을 추가해 총 6종을 지원합니다.
+아래 6종과 각 기종에 표시된 순정 펌웨어 버전을 지원합니다.
 
 | 기종 | 순정 펌웨어 |
 | --- | ---: |
@@ -63,35 +91,52 @@ WILDMOD는 Olympus와 OM SYSTEM 카메라의 연속 자동초점과 피사체 �
 ### Testing limitations and user responsibility
 
 > [!WARNING]
-> **The E-M1X is the only camera I own.** I use it for most field tests and performance evaluations. It will remain the reference camera for future development.
+> **I own an E-M1X and an OM-1 Mark II.** I use these two cameras for field tests. I have not verified operation on other camera bodies.
 >
-> **PC file testing only.** This build has not been tested for startup or shooting on any physical camera.
+> This pre-release supports file conversion for six models. The OM-1 Mark II is still being optimized and is not included in v0.3.1.
 >
 > You assume full responsibility for using any files or tools from this project. The developer accepts no liability for malfunctions, equipment damage, or data loss during firmware installation or use.
 
+### Project results
+
+**See how C-AF+TR changes on your camera.** Watch the green tracking box and the phase-detection AF points in the two demos.
+
+- [OM-1 Mark II](#om-1-mark-ii) — Development preview. Optimization is underway.
+- [E-M1X](#e-m1x) — On-camera tracking demo.
+
 ### Roadmap
+
+- **Expand AF tracking support** to the OM-1 Mark II, OM-1 and OM-3.
 
 - **Improve C-AF+TR performance** when the subject changes direction or briefly disappears from view.
 - **Electronic shutter, Low burst** — Tracker integration and continuity between frames remain under review.
 - **Link spot metering to tracking** so the metering point follows the subject.
 - **Integrate AI subject detection** so C-AF+TR can use the detected position to follow the same subject.
 
-### WILDMOD v0.2.1 TEST · Windows preview
+### WILDMOD v0.3.1 · Windows preview
 
-**[Download the Windows pre-release](https://github.com/diesiraeq-lab/WILDMOD/releases/tag/v0.2.1)** · Select `WILDMOD-v0.2.1-AF48.03-NOLOG-TEST.exe` under **Assets**. This build was prepared for private evaluation. Redistribution rights for the embedded modification data have not been confirmed.
+**[Download the Windows pre-release](https://github.com/diesiraeq-lab/WILDMOD/releases/tag/v0.3.1)** · Select `WILDMOD-v0.3.1.exe` under **Assets**. This build was prepared for private evaluation. Redistribution rights for the embedded modification data have not been confirmed.
 
 When a bird takes off, the tracking marker can stay on the branch. WILDMOD is an independent firmware project for Olympus and OM SYSTEM cameras. Its first goal is to follow a selected subject as soon as it moves and keep tracking it against a busy background.
 
-#### Changes in v0.2.1 
+#### Changes in v0.3.1
 
-- Stabilized the tracker UI and integrated tracking with **mechanical shutter Low bursts**. Electronic Low remains under review.
-- At the first half-press, the tracker prefers a valid position registered by the camera and falls back to the selected AF point. Later candidates do not replace the starting point during the same press.
-- Detecting a release clears the temporary coordinates. Very brief releases may go undetected.
-- A separate E-M1X logging build showed a delay before the first tracking display after startup. This remains unverified in the NOLOG build.
+The E-M1X remains supported. These changes apply to the **other five supported models**.
+
+1. Improved AF tracking with the electronic shutter.
+2. Improved camera stability.
+
+**Tracking sequence**  
+Stock C-AF → C-AF+TR (green tracking box) → additional algorithm (PDAF points displayed)
+
+> [!WARNING]
+> Focusing immediately after power-on may cause problems. Allow the internal processor to finish starting up.
+>
+> The AEL/AFL button has a known compatibility issue with C-AF+TR. A fix is planned.
 
 #### Supported cameras for PC file conversion
 
-**E-M1 Mark II 3.7** brings the total to six cameras.
+The six supported models require the stock firmware versions listed below.
 
 | Camera | Stock firmware |
 | --- | ---: |
