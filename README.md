@@ -52,7 +52,7 @@ WILDMOD는 Olympus와 OM SYSTEM 카메라의 연속 자동초점과 피사체 �
 
 ### v0.3.1 변경 사항
 
-E-M1X는 계속 지원합니다. 다음 두 개선 사항은 **E-M1X를 제외한 기존 5종**에 적용됩니다.
+**E-M1X를 포함한 기존 6종**에 적용됩니다.
 
 1. 전자식 셔터 사용 시 AF 추적 성능을 개선했습니다.
 2. 카메라 동작 안정성을 개선했습니다.
@@ -121,7 +121,7 @@ When a bird takes off, the tracking marker can stay on the branch. WILDMOD is an
 
 #### Changes in v0.3.1
 
-The E-M1X remains supported. These changes apply to the **other five supported models**.
+These changes apply to the **ALL SIX supported models**.
 
 1. Improved AF tracking with the electronic shutter.
 2. Improved camera stability.
