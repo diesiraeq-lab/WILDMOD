@@ -6,6 +6,8 @@
 > v0.3.1은 기존 6종의 파일 변환을 지원하는 시험판입니다. OM-1 Mark II는 최적화 중이며 이번 배포본에는 포함되지 않습니다.
 >
 > 이 프로젝트의 산출물을 사용하는 데 따른 모든 책임은 사용자 본인에게 있습니다. 제작자는 펌웨어 장입 또는 사용 중 발생하는 오작동, 기기 손상, 데이터 손실에 대해 책임을 지지 않습니다.
+>
+> OM5 실기 장입 결과 재부팅을 유발한다는 레포트가 보고되었습니다. 사용에 유의하시기 바랍니다.
 
 ## 프로젝트 성과
 
@@ -96,6 +98,8 @@ WILDMOD는 Olympus와 OM SYSTEM 카메라의 연속 자동초점과 피사체 �
 > This pre-release supports file conversion for six models. The OM-1 Mark II is still being optimized and is not included in v0.3.1.
 >
 > You assume full responsibility for using any files or tools from this project. The developer accepts no liability for malfunctions, equipment damage, or data loss during firmware installation or use.
+>
+> It has been reported that loading OM5 onto the actual device causes a reboot. Please exercise caution when using it.
 
 ### Project results
 
